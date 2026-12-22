@@ -1,0 +1,20 @@
+:root { --navy: #0b2545; --navy-light: #174a7e; --grey: #f1f4f8; }
+html { scroll-behavior: smooth; }
+body { background: var(--grey); font-family: "Segoe UI", system-ui, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+h1, h2 { color: var(--navy); font-weight: 700; }
+.bg-navy, footer { background: var(--navy); color: #fff; }
+footer a { color: #cfe0f5; margin: 0 .5rem; }
+.nav-link.active { border-bottom: 3px solid #fff; }
+.hero { background: var(--navy); color: #fff; padding: 4rem 0; border-top: 1px solid #ffffff22; }
+.hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.5rem); }
+.card { border: 0; border-radius: 14px; box-shadow: 0 4px 16px #0b254514; }
+.stat { height: 100%; border-top: 4px solid var(--navy-light); transition: transform .2s; }
+.stat:hover { transform: translateY(-3px); }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover, .btn-navy:focus-visible { background: var(--navy-light); color: #fff; }
+section, #alerts { scroll-margin-top: 80px; }
+#alerts { position: fixed; top: 70px; right: 1rem; left: 1rem; max-width: 420px; margin-left: auto; z-index: 1060; }
+.table th, .table td { white-space: nowrap; }
+dd { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
